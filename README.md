@@ -35,7 +35,7 @@ Built in Excel, featuring:
 - Profit by Sub-Category, Monthly Sales Trend, Top 10 Products, Profit by Segment
 - A custom Profit Margin heatmap (Category × Region)
 
-
+![Dashboard Screenshot](dashboard_screenshot.jpeg)
 
 ## 📁 Repository Contents
 - `superstore_analysis.py` — full Python analysis and regression script
